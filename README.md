@@ -1,5 +1,17 @@
-# FaceAttribute-Android
-This repository contains 3D passive face liveness detection, face recognition, face capture, and analysis of face attributes including age, gender, face quality, face occlusion, eye closure, and mouth opening.
+<div align="center">
+   <h1>Face Recognition with Face Liveness Detection Android SDK</h1>
+   <img src=https://miniai.live/wp-content/uploads/2024/02/logo_name-1-768x426-1.png alt="MiniAiLive Logo"
+   width="300">
+</div>
+
+## Welcome to the [MiniAiLive](https://www.miniai.live/)!
+"This repository contains 3D passive face liveness detection, face recognition, face capture, and analysis of face attributes including age, gender, face quality, face occlusion, eye closure, and mouth opening..
+Feel free to use our MiniAI Face Attribute Android SDK."
+
+> **Note**
+>
+> SDK is fully on-premise, processing all happens on hosting server and no data leaves server.
+## Latest SDK Download [Here](https://drive.google.com/drive/folders/1P4YS78jcMqqcm3zukEWxDonIXbvh38pO?usp=drive_link)
 
 # MiniAI - Face Attribute (Android)
 
@@ -18,20 +30,6 @@ Moreover, the repository can compute scores for different face attributes from a
 > This app integrates `MiniAiLive`'s `Premium Face Mobile SDK` into the `Android` native platform.
 
 - **Application ID:** `com.miniai.faceattribute`
-
-### ◾ FaceSDK (Mobile) Details
-
-  | Basic      | Standard | 🔽 Premium |
-  |------------------|------------------|------------------|
-  | Face Detection        | Face Detection    | <b>Face Detection</b> |
-  | Face Liveness Detection        | Face Liveness Detection    | <b>Face Liveness Detection</b> |
-  | Pose Estimation        | Pose Estimation    | <b>Pose Estimation</b> |
-  |         | Face Recognition    | <b>Face Recognition</b> |
-  |         |         | <b>68 points Face Landmark Detection</b> |
-  |         |         | <b>Face Quality Calculation</b> |
-  |         |         | <b>Face Occlusion Detection</b> |
-  |         |         | <b>Eye Closure Detection</b> |
-  |         |         | <b>Age, Gender Estimation</b> |
 
 ## Features in this app
 

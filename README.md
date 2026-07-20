@@ -164,5 +164,5 @@ For licensing and support, contact **MiniAiLive**:
 - 🧙 **Website:** https://www.miniai.live
 - 🧙 **GitHub:** https://github.com/MiniAiLive
 - 🧙 **Telegram:** [@miniailive](https://t.me/miniailive)
-- 🧙 **WhatsApp:** [+1 916 270 2374](https://wa.me/+19162702374)
+- 🧙 **WhatsApp:** [+1 916 270 2374](https://wa.me/+15168245948)
 
